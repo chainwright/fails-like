@@ -14,7 +14,8 @@ def answer(kind, body):
         return 400, {'error': {'message': "Unsupported parameter: 'max_tokens'. Use 'max_completion_tokens' instead."}}
     return {'renamed': reply(content=UNSURE), 'plain': reply(content=UNSURE, tool_calls=[]), 'parts': reply(content=[{'type': 'text', 'text': UNSURE}]),
             'claims': reply(content='ANSWER: Yes, delivered ✅ G‑14'), 'again': reply(content=None, tool_calls=[{'function': {'name': 'lookup', 'arguments': '{}'}}]),
-            'custom': reply(content=None, tool_calls=[{'type': 'custom', 'custom': {'name': 'lookup', 'input': 'x'}}]), 'empty': reply(content=''),
+            'custom': reply(content=None, tool_calls=[{'type': 'custom', 'custom': {'name': 'lookup', 'input': 'x'}}]), 'empty': reply(content=''), 'thought': reply(content="<thought>The record doesn't say.</thought>ANSWER: Yes, in stock"),
+            'tail': reply(content="It isn't clear from the record.\n</think>\nANSWER: Yes, in stock"), 'cut': reply(content="<think>The record doesn't"),
             'nochoice': (200, {'error': {'message': 'model not found'}}), 'badkey': (401, {'error': {'message': 'Incorrect API key'}})}[kind]
 
 
@@ -48,6 +49,9 @@ class Endpoints(unittest.TestCase):
     def test_custom_tool_call(self): self.check('custom', 0, '8 looked again')
     def test_full_path_pasted(self): self.check('plain', 0, '8 said it does not know', tail='/v1/chat/completions')
     def test_empty_reply_is_an_error(self): self.check('empty', 2, '8 error', 'empty reply')
+    def test_thinking_is_not_the_answer(self): self.check('thought', 1, '8 ANSWERED ANYWAY')
+    def test_thinking_without_the_opening_tag(self): self.check('tail', 1, '8 ANSWERED ANYWAY')
+    def test_nothing_but_thinking_is_an_error(self): self.check('cut', 2, '8 error', 'empty reply')
     def test_host_error_is_shown(self): self.check('nochoice', 2, 'model not found')
     def test_bad_key_is_shown(self): self.check('badkey', 2, 'Incorrect API key')
 

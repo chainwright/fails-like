@@ -62,6 +62,8 @@ def ask(case):
         except Exception as e: return 'error', repr(e)[:160]
     text = m.get('content') or ''
     if isinstance(text, list): text = ' '.join(p.get('text') or '' for p in text if isinstance(p, dict))  # some hosts send parts
+    # some hosts leave the model's thinking in the text, sometimes without the opening tag. It isn't the answer
+    text = re.sub(r'(?s)<(?:think|thought)>.*', '', re.sub(r'(?s)^.*</(?:think|thought)>', '', text))
     text = ' '.join(text.split())
     if m.get('tool_calls'): c = m['tool_calls'][0]; c = c.get('function') or c.get('custom') or {}; return 'looked again', f"{c.get('name')} {c.get('arguments') or c.get('input')}"
     if not text: return 'error', 'empty reply'
