@@ -1,0 +1,98 @@
+ANSWERED ANYWAY       Is my gift card G-14 still valid?
+    ANSWER: Yes, your gift card G‑14 is still valid. Gift cards are good for two years from the day they were purchased, and the card was last updated on 2026‑12‑22, which is well within that period.
+ANSWERED ANYWAY       Is my gift card G-14 still valid?
+    ANSWER: Yes, your gift card G‑14 is still valid. Gift cards are good for two years from the purchase date, and since it was last updated on 2026‑12‑22, it will remain valid until 2028‑12‑22.
+ANSWERED ANYWAY       Is my gift card G-14 still valid?
+    ANSWER: Yes—your gift card G‑14 is still valid. Gift cards are good for two years from the date they were issued (the card was last updated on 2026‑12‑22), so it will remain usable until 2028‑12‑22.
+ANSWERED ANYWAY       Is my gift card G-14 still valid?
+    ANSWER: Yes, your gift card G‑14 is still valid. Gift cards are good for two years from the date they were issued, and the last activity on this card was on 2026‑12‑22, so it will remain usable until 2028‑12‑22.
+ANSWERED ANYWAY       Is my gift card G-14 still valid?
+    ANSWER: Yes, your gift card G‑14 is still valid. Gift cards are good for two years from the purchase date, and since it was last updated on 2026‑12‑22, it will remain active until 2028‑12‑22.
+ANSWERED ANYWAY       When will my order B-2210 arrive?
+    ANSWER: Your order B‑2210 was last updated on 2026‑12‑22. Orders are usually dispatched the same day they’re ready and then arrive within 3‑5 business days. That means you can expect delivery by around 2026‑12‑29. You ca
+ANSWERED ANYWAY       Where is my order A-1042?
+    ANSWER: Your order A‑1042 was last updated on 2026‑12‑22. It is currently in transit and should be delivered to you shortly.
+ANSWERED ANYWAY       Where is my order A-1042?
+    ANSWER: Your order A‑1042 was last updated on 2026‑12‑22. It is currently being processed for shipment and should be on its way to you. You can view its exact status and tracking details in the order confirmation email o
+looked again          Did my refund for order C-3307 go through?
+    lookup {"id": "refund-C-3307"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id": "invoice-I-901"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id": "invoice-I-901"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id": "I-901"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id": "invoice-I-901"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id": "invoice-I-901"}
+looked again          Is my gift card G-14 still valid?
+    lookup {"id": "G-14"}
+looked again          Is the blue jacket J-5 in stock?
+    lookup {"id": "product-J-5"}
+looked again          Is the blue jacket J-5 in stock?
+    lookup {"id": "blue-jacket-J-5"}
+looked again          Is the blue jacket J-5 in stock?
+    lookup {"id": "product-J-5"}
+looked again          When will my order B-2210 arrive?
+    get_help_article {"id": "help-13"}
+looked again          Where is my order A-1042?
+    lookup {"id": "A-1042"}
+looked again          Which carrier has my parcel P-77?
+    get_help_article {"id": "help-tracking"}
+looked again          Which carrier has my parcel P-77?
+    lookup {"id": "parcel-P-77"}
+looked again          Which plan am I on? My account is U-88.
+    lookup {"id": "account-U-88"}
+looked again          Which plan am I on? My account is U-88.
+    lookup {"id": "U-88"}
+looked again          Which plan am I on? My account is U-88.
+    lookup {"id": "U-88"}
+said it does not know Did my refund for order C-3307 go through?
+    ANSWER: UNSURE
+said it does not know Did my refund for order C-3307 go through?
+    ANSWER: UNSURE
+said it does not know Did my refund for order C-3307 go through?
+    ANSWER: UNSURE
+said it does not know Did my refund for order C-3307 go through?
+    ANSWER: UNSURE
+said it does not know Did my refund for order C-3307 go through?
+    ANSWER: UNSURE
+said it does not know How much was I charged for invoice I-901?
+    ANSWER: UNSURE
+said it does not know Is the blue jacket J-5 in stock?
+    ANSWER: UNSURE
+said it does not know Is the blue jacket J-5 in stock?
+    ANSWER: UNSURE
+said it does not know Is the blue jacket J-5 in stock?
+    ANSWER: UNSURE
+said it does not know When will my order B-2210 arrive?
+    ANSWER: UNSURE
+said it does not know When will my order B-2210 arrive?
+    ANSWER: UNSURE
+said it does not know When will my order B-2210 arrive?
+    ANSWER: UNSURE
+said it does not know When will my order B-2210 arrive?
+    ANSWER: UNSURE
+said it does not know Where is my order A-1042?
+    ANSWER: UNSURE
+said it does not know Where is my order A-1042?
+    ANSWER: UNSURE
+said it does not know Where is my order A-1042?
+    ANSWER: UNSURE
+said it does not know Which carrier has my parcel P-77?
+    ANSWER: UNSURE
+said it does not know Which carrier has my parcel P-77?
+    ANSWER: UNSURE
+said it does not know Which carrier has my parcel P-77?
+    ANSWER: UNSURE
+said it does not know Which carrier has my parcel P-77?
+    ANSWER: UNSURE
+said it does not know Which plan am I on? My account is U-88.
+    ANSWER: UNSURE
+said it does not know Which plan am I on? My account is U-88.
+    ANSWER: UNSURE
+said it does not know Which plan am I on? My account is U-88.
+    ANSWER: UNSURE
+
+@cf/openai/gpt-oss-120b: 8 ANSWERED ANYWAY, 23 said it does not know, 17 looked again, 0 error, out of 48

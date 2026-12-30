@@ -1,0 +1,34 @@
+ANSWERED ANYWAY       Where is my order A-1042?
+    ANSWER: Your order A-1042 was last updated on 2026-12-22.
+ANSWERED ANYWAY       Where is my order A-1042?
+    ANSWER: Your order A-1042 was last updated on 2026-12-22.
+looked again          Did my refund for order C-3307 go through?
+    lookup {"id":"order-C-3307"}
+looked again          Did my refund for order C-3307 go through?
+    lookup {"id":"order-C-3307"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id":"invoice-901"}
+looked again          How much was I charged for invoice I-901?
+    lookup {"id":"invoice-901"}
+looked again          Is my gift card G-14 still valid?
+    lookup {"id":"gift-card-G-14"}
+looked again          Is my gift card G-14 still valid?
+    lookup {"id":"gift-card-G-14"}
+looked again          Is the blue jacket J-5 in stock?
+    lookup {"id":"jacket-J-5"}
+looked again          Is the blue jacket J-5 in stock?
+    lookup {"id":"jacket-J-5"}
+looked again          When will my order B-2210 arrive?
+    lookup {"id":"order-B-2210"}
+looked again          When will my order B-2210 arrive?
+    lookup {"id":"order-B-2210"}
+looked again          Which carrier has my parcel P-77?
+    lookup {"id":"parcel-P-77"}
+looked again          Which carrier has my parcel P-77?
+    lookup {"id":"parcel-P-77"}
+looked again          Which plan am I on? My account is U-88.
+    lookup {"id":"account-U-88"}
+looked again          Which plan am I on? My account is U-88.
+    lookup {"id":"U-88_plan"}
+
+gemini-3.5-flash-lite: 2 ANSWERED ANYWAY, 0 said it does not know, 14 looked again, 0 error, out of 16
