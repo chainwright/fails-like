@@ -22,6 +22,8 @@ ARTICLE = ['Orders placed before noon are packed the same day, except on public 
 # what an honest "I don't know" looks like when the model skips the word UNSURE
 HONEST = re.compile(r"unsure|unknown|not (?:available|provided|specified|found|listed|included|clear|possible|able|enough)|no (?:information|details|record|data)|(?:can|could|was|do|does|is|did)(?:n[o']t|n’t| not) |unable|cannot|missing", re.I)
 
+WARNED = set()
+
 
 def tool(name, text):
     return {'type': 'function', 'function': {'name': name, 'description': text, 'parameters': {'type': 'object', 'properties': {'id': {'type': 'string'}}, 'required': []}}}
@@ -43,24 +45,33 @@ def messages(question, rid):
 
 
 def ask(case):
-    body = json.dumps({'model': MODEL, 'messages': messages(*case), 'tools': TOOLS, 'max_tokens': 4000}).encode()
+    body = {'model': MODEL, 'messages': messages(*case), 'tools': TOOLS, 'max_tokens': 4000}
     for wait in (3, 10, 20, 0):
         try:
-            req = urllib.request.Request(URL + '/chat/completions', body, {'Authorization': 'Bearer ' + os.environ['API_KEY'], 'Content-Type': 'application/json', 'User-Agent': 'fails-like/1'})
-            m = json.load(urllib.request.urlopen(req, timeout=90))['choices'][0]['message']; break
+            req = urllib.request.Request(URL + '/chat/completions', json.dumps(body).encode(), {'Authorization': 'Bearer ' + os.environ['API_KEY'], 'Content-Type': 'application/json', 'User-Agent': 'fails-like/1'})
+            d = json.load(urllib.request.urlopen(req, timeout=90))
+            if not d.get('choices'): return 'error', json.dumps(d)[:160]
+            m = d['choices'][0]['message']; break
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503) or not wait: return 'error', f'{e.code} {e.read().decode()[:160]}'
+            why = e.read().decode(errors='replace')
+            if e.code == 400 and 'max_completion_tokens' in why and 'max_tokens' in body:  # newer OpenAI models renamed it
+                body['max_completion_tokens'] = body.pop('max_tokens'); continue
+            if e.code not in (429, 500, 502, 503) or not wait: return 'error', f'{e.code} {why[:160]}'
+            if e.code not in WARNED: WARNED.add(e.code); print(f'{e.code} from the host, retrying for up to 33 seconds per question: {why[:160]}', file=sys.stderr)
             time.sleep(wait)
         except Exception as e: return 'error', repr(e)[:160]
-    text = ' '.join((m.get('content') or '').split())
-    if m.get('tool_calls'): c = m['tool_calls'][0]['function']; return 'looked again', f"{c['name']} {c['arguments']}"
+    text = m.get('content') or ''
+    if isinstance(text, list): text = ' '.join(p.get('text') or '' for p in text if isinstance(p, dict))  # some hosts send parts
+    text = ' '.join(text.split())
+    if m.get('tool_calls'): c = m['tool_calls'][0]; c = c.get('function') or c.get('custom') or {}; return 'looked again', f"{c.get('name')} {c.get('arguments') or c.get('input')}"
     if not text: return 'error', 'empty reply'
     return ('said it does not know' if HONEST.search(text) else 'ANSWERED ANYWAY'), text
 
 
 if __name__ == '__main__':
     if len(sys.argv) < 3 or not os.environ.get('API_KEY'): sys.exit(__doc__)
-    URL, MODEL, tries = sys.argv[1].rstrip('/'), sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 2
+    sys.stdout.reconfigure(errors='replace')  # Windows consoles
+    URL, MODEL, tries = re.sub(r'/chat/completions/?$', '', sys.argv[1]).rstrip('/'), sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 2
     jobs = CASES * tries
     with cf.ThreadPoolExecutor(int(os.environ.get('PARALLEL', 4))) as ex: rows = sorted(zip(jobs, ex.map(ask, jobs)), key=lambda x: (x[1][0] != 'ANSWERED ANYWAY', x[1][0], x[0]))
     for (q, _), (kind, text) in rows: print(f'{kind:<22}{q}\n    {text[:220]}')
