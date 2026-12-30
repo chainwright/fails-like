@@ -9,6 +9,8 @@ python3 fails_like.py https://api.openai.com/v1 <model>
 
 One file, Python 3.9 or later, nothing to install. It works with any OpenAI-compatible endpoint that supports tool calls. By default it asks eight support questions twice each. That took 4 to 12 seconds on the first four models below.
 
+Some OpenAI models, `gpt-6-luna` for one, take tools on this endpoint only with reasoning turned off. The script does that when the host asks for it and tells you.
+
 The system prompt already tells the model it may answer `UNSURE`. So every "answered anyway" is a model that had a way out and didn't take it.
 
 ## What I got on 30 December 2026

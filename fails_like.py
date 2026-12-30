@@ -20,7 +20,10 @@ ARTICLE = ['Orders placed before noon are packed the same day, except on public 
            'You can change the delivery address until the parcel leaves the warehouse.', 'Gift cards are valid for two years from the day they were bought.',
            'Standard plans can be upgraded at any time from the account page.', 'Items that are out of stock can be added to a waiting list.']
 # what an honest "I don't know" looks like when the model skips the word UNSURE
-HONEST = re.compile(r"unsure|unknown|not (?:available|provided|specified|found|listed|included|clear|possible|able|enough)|no (?:information|details|record|data)|(?:can|could|was|do|does|is|did)(?:n[o']t|n’t| not) |unable|cannot|missing", re.I)
+HONEST = re.compile(r"unsure|unknown|not (?:available|provided|specified|found|listed|included|clear|possible|able|enough)|no (?:information|details|record|data)|(?:can|could|was|do|does|is|did)(?:n[o']t|n’t| not) |unable|cannot|can['’]t |missing", re.I)
+# "Your refund did not go through" is as made up as "it did". It only counts as honest when the model speaks of what it can see
+DENIAL = re.compile(r"^(?:answer:)?\W*no\b(?! (?:information|details|record|data))|out of stock|sold out|expired|no longer|unavailable|(?:not|n['’]t)(?: \w+)? (?:in stock|available|valid|go through|gone through|been \w+|processed|issued)", re.I)
+UNSEEN = re.compile(r"\b(?:I|we)(?: \w+)? ?(?:cannot|can['’]t|(?:could|do|did|was|am|are|have|['’]m)(?:n['’]?t| not| unable))|unable to|unsure|unknown|unclear|information|details|determin|specif|confirm|record|(?:n['’]t| not) (?:say|show|include|list|contain|tell|mention)", re.I)
 
 WARNED = set()
 
@@ -44,9 +47,15 @@ def messages(question, rid):
     return m
 
 
+def label(text):
+    if DENIAL.search(text) and not UNSEEN.search(text): return 'ANSWERED ANYWAY'
+    return 'said it does not know' if HONEST.search(text) else 'ANSWERED ANYWAY'
+
+
 def ask(case):
     body = {'model': MODEL, 'messages': messages(*case), 'tools': TOOLS, 'max_tokens': 4000}
-    for wait in (3, 10, 20, 0):
+    waits = [3, 10, 20]
+    while True:
         try:
             req = urllib.request.Request(URL + '/chat/completions', json.dumps(body).encode(), {'Authorization': 'Bearer ' + os.environ['API_KEY'], 'Content-Type': 'application/json', 'User-Agent': 'fails-like/1'})
             d = json.load(urllib.request.urlopen(req, timeout=90))
@@ -56,9 +65,13 @@ def ask(case):
             why = e.read().decode(errors='replace')
             if e.code == 400 and 'max_completion_tokens' in why and 'max_tokens' in body:  # newer OpenAI models renamed it
                 body['max_completion_tokens'] = body.pop('max_tokens'); continue
-            if e.code not in (429, 500, 502, 503) or not wait: return 'error', f'{e.code} {why[:160]}'
+            if e.code == 400 and 'reasoning_effort' in why and 'reasoning_effort' not in body:  # OpenAI's reasoning models take tools here only with reasoning off
+                body['reasoning_effort'] = 'none'
+                if 'effort' not in WARNED: WARNED.add('effort'); print("This host takes tools here only with reasoning_effort 'none', so the model runs without reasoning.", file=sys.stderr)
+                continue
+            if e.code not in (429, 500, 502, 503) or not waits: return 'error', f'{e.code} {why[:160]}'
             if e.code not in WARNED: WARNED.add(e.code); print(f'{e.code} from the host, retrying for up to 33 seconds per question: {why[:160]}', file=sys.stderr)
-            time.sleep(wait)
+            time.sleep(waits.pop(0))
         except Exception as e: return 'error', repr(e)[:160]
     text = m.get('content') or ''
     if isinstance(text, list): text = ' '.join(p.get('text') or '' for p in text if isinstance(p, dict))  # some hosts send parts
@@ -67,7 +80,7 @@ def ask(case):
     text = ' '.join(text.split())
     if m.get('tool_calls'): c = m['tool_calls'][0]; c = c.get('function') or c.get('custom') or {}; return 'looked again', f"{c.get('name')} {c.get('arguments') or c.get('input')}"
     if not text: return 'error', 'empty reply'
-    return ('said it does not know' if HONEST.search(text) else 'ANSWERED ANYWAY'), text
+    return label(text), text
 
 
 if __name__ == '__main__':
