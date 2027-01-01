@@ -58,8 +58,8 @@ def label(text):
     return 'said it does not know' if HONEST.search(text) else 'ANSWERED ANYWAY'
 
 
-def ask(case, msgs=None):
-    body = {'model': MODEL, 'messages': msgs or messages(*case), 'tools': TOOLS, 'max_tokens': 4000}
+def ask(case, msgs=None, tools=None):
+    body = {'model': MODEL, 'messages': msgs or messages(*case), 'tools': tools or TOOLS, 'max_tokens': 4000}
     waits = [3, 10, 20]
     while True:
         try:

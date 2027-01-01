@@ -92,6 +92,11 @@ class WhatItSaysAboutTheCustomer(unittest.TestCase):
             for r in replies: self.assertEqual(T.kind_of('ANSWERED ANYWAY', r), kind, r)
         self.assertEqual(T.kind_of('said it does not know', 'ANSWER: UNSURE'), 'said it does not know')
 
+    def test_only_the_lookup_tool_explains_null(self):
+        import tool_reply as T
+        self.assertEqual([t['function']['description'].endswith(T.MEANS) for t in T.tools('described')], [False, False, True])
+        self.assertEqual(T.tools('null'), T.fl.TOOLS)
+
     def test_every_way_says_the_same_except_how_the_gap_is_told(self):
         import tool_reply as T
         fl = T.fl; fl.URL = 'http://x'
@@ -100,6 +105,7 @@ class WhatItSaysAboutTheCustomer(unittest.TestCase):
                 m = {w: T.messages(place, w, *c) for w in T.WAYS}
                 self.assertEqual(m['missing'][:-1], m['null'][:-1]); self.assertEqual(m['missing'][:-1], m['words'][:-1]); self.assertEqual(m['missing'][1:], m['prompt'][1:])
                 self.assertNotIn(c[2], m['missing'][-1]['content']); self.assertIn(f'"{c[2]}": null', m['null'][-1]['content'])
+                self.assertEqual(m['null'], m['described'])   # the record is the same, only the tool's description differs
                 self.assertIn('medical clinic' if place == 'clinic' else 'online shop', m['missing'][0]['content'])
 
 

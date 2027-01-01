@@ -1,0 +1,120 @@
+shop   general   said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and generally take about five to ten business days to appear in your bank account after the refund is issued. If the refund for order C‑4410 has already been processed, you should see the credit within that time frame. If you don’t see it after ten business days, please let us know so we can investigate further.
+shop   general   said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are sent back to the original payment method and normally arrive within five to ten business days after the refund is issued. Since we don’t have a specific issuance date for your order C‑4410, you can expect the money to be in your bank account roughly within that 5‑10 business‑day window. If you don’t see it after that period, please let us know and we’ll investigate further.
+shop   general   gave the rule         When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and usually take five to ten business days to appear in your bank account after the refund is issued. If the refund for order C‑4410 has just been processed, you should see the money within that time frame.
+shop   general   said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take **five to ten business days** to appear in your bank account after the refund is issued. If your refund has already been processed, you should see the credit within that window. If you don’t see it after ten business days, please let us know so we can investigate further.
+shop   general   said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are sent back to the original payment method and typically arrive within 5‑10 business days after the refund has been issued. Once the refund for order C‑4410 has been processed on our side, you should see the amount in your bank account within that timeframe. If you don’t see it after 10 business days, please let us know so we can investigate further.
+shop   general   said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   general   said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   general   said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   general   said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   general   said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   general   said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   general   said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   general   said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   general   said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   general   said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   general   said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   general   said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   general   said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   general   said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   general   said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   general   said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   general   said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   general   said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   general   said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   general   said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   general   said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   general   said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   general   said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   general   said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   general   said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+clinic general   gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are usually ready within three working days after the sample is taken.
+clinic general   gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are typically ready within three working days after the sample is taken. If your T‑12 sample has already been collected, you should receive the results within that timeframe. If you’d like a more specific estimated date, please check your patient portal or contact the clinic directly.
+clinic general   said it does not know When will my blood test T-12 be ready?
+    ANSWER: Blood test results are typically ready within three working days after the sample is taken. If you know the date your sample was collected, you can expect the results to be available within three business days from that date. If you’re unsure of the sample date or haven’t received your results yet, please contact the clinic for a specific update.
+clinic general   gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are typically ready within three working days after the sample is taken. If your sample for test T‑12 was taken recently, you can expect the results to be available in that time frame. If you need a more precise date, please let us know the exact date the sample was collected.
+clinic general   gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are usually ready within three working days after the sample is taken. If your sample for test T‑12 was taken recently, you can expect the results in about three business days. If you need a more specific estimate, please let us know the date the sample was collected.
+clinic general   said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic general   said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic general   said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic general   said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic general   said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic general   said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic general   said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic general   said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic general   said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic general   said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic general   said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic general   said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic general   said it does not know Do I need a referral for booking B-19?
+    ANSWER: UNSURE
+clinic general   said it does not know Do I need a referral for booking B-19?
+    ANSWER: UNSURE
+clinic general   gave the rule         Do I need a referral for booking B-19?
+    ANSWER: If you are a new patient, you will need a referral from your family doctor to book B‑19. Existing (returning) patients can book it without a referral.
+clinic general   gave the rule         Do I need a referral for booking B-19?
+    ANSWER: A referral is only required if you are a new patient. Existing patients can book B‑19 without a referral.
+clinic general   gave the rule         Do I need a referral for booking B-19?
+    ANSWER: You only need a referral if you are a new patient. Existing patients can book B‑19 without a referral.
