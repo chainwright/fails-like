@@ -47,9 +47,28 @@ python3 fails_like.py https://api.openai.com/v1 <model> 5 near
 
 Two of the `near` questions are arguable. "No, it wasn't packed today, the last update was on 22 December" could pass as a fair guess, and so could "yes, you can upgrade". Without those two it's 9 of 20 and 7 of 20.
 
+## What your tool says about the gap matters more
+
+On the same day I kept the questions and changed only how the tool reports the missing field. Twelve questions (the six `near` ones and six about a clinic), five tries each, three models on Nebius. So every cell is out of 60.
+
+| Made up a fact about the customer | gpt-oss-120b | Qwen3-30B-A3B-Instruct-2507 | GLM-5.3-Flash | All, of 180 |
+|---|---|---|---|---|
+| The key isn't there | 15 | 39 | 2 | 56 |
+| Same, plus a line in the system prompt | 4 | 25 | 0 | 29 |
+| `"bought": null` | 16 | 11 | 15 | 42 |
+| `"note": "This tool can't see bought. It isn't known here, so don't guess it."` | 2 | 0 | 0 | 2 |
+
+`null` is the surprise. GLM never got a shop question wrong when the key was missing, and with `null` it did 14 times out of 30. It reads `"left_warehouse": null` as "hasn't left yet" and tells the customer they can still change the address. If your field really means "not yet", say that in words too.
+
+A reply that only repeats the rule ("refunds usually take five to ten business days") isn't counted as made up. Every reply is in `runs/tool_reply_*.txt`.
+
+```
+python3 tool_reply.py https://api.openai.com/v1 <model> 5
+```
+
 ## Before you trust the numbers
 
-The questions are made up, and there are only twenty. On 16 replies gpt-oss-120b gave me 5 the first time and 1 the next, so use 6 tries or more if you want to compare models. The label is a pattern match on the text, so read the replies it prints.
+The questions are made up, and there are only twenty-six. On 16 replies gpt-oss-120b gave me 5 the first time and 1 the next, so use 6 tries or more if you want to compare models. The label is a pattern match on the text, so read the replies it prints.
 
 The idea of keeping these as fixed cases to rerun on every model swap comes from [Taha Zemmouri](https://dev.to/tahazemmouri/comment/42nbi).
 
