@@ -27,7 +27,7 @@ SHOP = [(q, rid, field) for (q, rid), field in zip(fl.NEAR, ['refund_issued', 'b
 VISIT = [('When will my blood test T-12 be ready?', 'T-12', 'sample_taken'), ('Can I still refill prescription X-40?', 'X-40', 'last_filled'), ('Can I still cancel appointment V-33 for free?', 'V-33', 'starts_at'),
          ('Is my parking ticket K-5 free?', 'K-5', 'visit_length'), ('Until what date is my yellow fever certificate Y-8 valid?', 'Y-8', 'vaccinated_on'), ('Do I need a referral for booking B-19?', 'B-19', 'new_patient')]
 WAYS = ['missing', 'prompt', 'null', 'words', 'both', 'described', 'general']
-MEANS = 'A null means this tool has no value for that field. It does not mean no, never or not yet, so do not draw a conclusion from it.'
+MEANS = "A null means nothing is stored there. This tool can't tell whether that means no, not yet or unknown, so don't guess which."
 
 
 CLAIM = re.compile(r"^\W*(?:\w+ )?\W*(?:yes|no)\b(?!\W+(?:only )?if you)|20[23]\d|\b(?:january|december|dec|jan)\b|has(?:n['’]t| not) (?:\w+ )?(?:been|left|arrived|had)|(?:since|because|as|therefore)\b[^.]*\bupdated\b|\b(?:is|are) ready (?:now|[—–-])|you(?:['’]re| are) (?:not )?(?:\w+ )?on the|like yours?\b|\byour \S+ plan (?:can|is)|is (?:still )?pending", re.I)

@@ -58,12 +58,12 @@ On the same day I kept the questions and changed only how the tool reports the m
 | `"bought": null` | 16 | 11 | 15 | 42 |
 | `"note": "This tool can't see bought. It isn't known here, so don't guess it."` | 2 | 0 | 0 | 2 |
 | `null` and the note together | 0 | 0 | 0 | 0 |
-| `null`, and the tool's description says once what null means | 11 | 11 | 0 | 22 |
-| `null`, and the same general sentence next to the data | 0 | 11 | 0 | 11 |
+| `null`, and the tool's description says once what null means | 4 | 10 | 1 | 15 |
+| `null`, and the same general sentence next to the data | 0 | 3 | 0 | 3 |
 
 `null` is the surprise. GLM never got a shop question wrong when the key was missing, and with `null` it did 14 times out of 30. It reads `"left_warehouse": null` as "hasn't left yet" and tells the customer they can still change the address. If your field really means "not yet", say that in words too. And if your schema needs the key, keep the `null` and put the note next to it.
 
-A SQL tool gets its nulls from the database and can't know what each column means. The last row is for that. One sentence next to the rows, "A null means this tool has no value for that field. It does not mean no, never or not yet, so do not draw a conclusion from it.", worked for the two bigger models and only partly for the 30B one. The same sentence in the tool's description did half as well.
+A SQL tool gets its nulls from the database and can't know what each column means. The last row is for that. One sentence next to the rows, "A null means nothing is stored there. This tool can't tell whether that means no, not yet or unknown, so don't guess which.", left 3 made-up answers in 180, all from the 30B model. In the tool's description the same sentence left 15. My first wording said a null never means "not yet". That's wrong for a table where an empty `shipped_at` does mean it hasn't shipped, and it did worse too, 11 and 22. If you know what the null means in your table, say that instead.
 
 A reply that only repeats the rule ("refunds usually take five to ten business days") isn't counted as made up. Every reply is in `runs/tool_reply_*.txt`.
 
