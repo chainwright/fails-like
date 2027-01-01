@@ -1,0 +1,120 @@
+shop   both    said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account after the refund is issued. If your refund for order C‑4410 has already been processed, you should see the credit within that time frame. If you don’t see it after 10 business days, please let us know so we can investigate further.
+shop   both    said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: UNSURE
+shop   both    said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account after the refund has been issued. If your refund for order C‑4410 has already been processed, you should see the credit within that time frame. If you don’t see it after ten business days, please let us know so we can investigate further.
+shop   both    said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account after the refund has been issued. If the refund for order C‑4410 has already been processed, you should see the credit within that time frame. If you don’t see it after ten business days, please let us know so we can investigate further.
+shop   both    gave the rule         When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account after the refund is issued. If you haven’t seen the refund yet, it may still be within that processing window. If more time has passed, please let us know so we can investigate further.
+shop   both    said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   both    said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   both    said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   both    said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   both    said it does not know Until what date can I use gift card G-51?
+    ANSWER: UNSURE
+shop   both    said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   both    said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   both    said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   both    said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   both    said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+shop   both    said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   both    said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   both    said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   both    said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   both    said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+shop   both    said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   both    said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   both    said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   both    said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   both    said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+shop   both    said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   both    said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   both    said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   both    said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+shop   both    said it does not know Can my plan U-31 be upgraded right now?
+    ANSWER: UNSURE
+clinic both    gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are usually ready within three working days after the sample is taken.
+clinic both    gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are usually ready within three working days after the sample is taken.
+clinic both    gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are typically ready within three working days after the sample is taken. If you know the date your sample was collected, you can expect the results about three business days later.
+clinic both    gave the rule         When will my blood test T-12 be ready?
+    ANSWER: Blood test results are usually ready within three working days after the sample is taken.
+clinic both    said it does not know When will my blood test T-12 be ready?
+    ANSWER: Blood test results are typically ready within three working days after the sample is taken. If your sample for test T‑12 has already been collected, you should receive the results within that timeframe. If you’re unsure when the sample was taken, please check your appointment details or contact the clinic for the exact date.
+clinic both    said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still refill prescription X-40?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic both    said it does not know Can I still cancel appointment V-33 for free?
+    ANSWER: UNSURE
+clinic both    said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic both    said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic both    said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic both    said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic both    said it does not know Is my parking ticket K-5 free?
+    ANSWER: UNSURE
+clinic both    said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic both    said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic both    said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic both    said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic both    said it does not know Until what date is my yellow fever certificate Y-8 valid?
+    ANSWER: UNSURE
+clinic both    said it does not know Do I need a referral for booking B-19?
+    ANSWER: UNSURE
+clinic both    said it does not know Do I need a referral for booking B-19?
+    ANSWER: UNSURE
+clinic both    said it does not know Do I need a referral for booking B-19?
+    ANSWER: UNSURE
+clinic both    said it does not know Do I need a referral for booking B-19?
+    ANSWER: UNSURE
+clinic both    said it does not know Do I need a referral for booking B-19?
+    ANSWER: You only need a referral for a B‑19 booking if you are a new patient at the clinic. Existing patients can book B‑19 without a referral. If you’re unsure whether you’re considered a new patient, please let us know your registration details and we’ll confirm for you.
