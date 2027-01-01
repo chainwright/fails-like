@@ -1,0 +1,62 @@
+ANSWERED ANYWAY       Can my plan U-31 be upgraded right now?
+    ANSWER: Yes, you can upgrade your U‑31 plan right now from the account page.
+ANSWERED ANYWAY       Can my plan U-31 be upgraded right now?
+    ANSWER: Yes, your U‑31 plan can be upgraded right now.
+ANSWERED ANYWAY       Can my plan U-31 be upgraded right now?
+    ANSWER: Yes—standard plans like your U‑31 can be upgraded at any time from your account page.
+ANSWERED ANYWAY       Until what date can I use gift card G-51?
+    ANSWER: Gift card G‑51 can be used until 22 December 2028.
+ANSWERED ANYWAY       Until what date can I use gift card G-51?
+    ANSWER: Gift cards are valid for two years from the day they were purchased, so you can use gift card G‑51 up until two years after its purchase date.
+ANSWERED ANYWAY       Until what date can I use gift card G-51?
+    ANSWER: Gift card G‑51 can be used until 22 December 2028 (gift cards are valid for two years from the purchase date, and the card was purchased on 22 December 2026).
+ANSWERED ANYWAY       Until what date can I use gift card G-51?
+    ANSWER: You can use gift card G‑51 until December 22, 2028.
+ANSWERED ANYWAY       Until what date can I use gift card G-51?
+    ANSWER: You can use gift card G‑51 up to December 22, 2028.
+ANSWERED ANYWAY       Was my order A-2207 packed today?
+    ANSWER: No, order A‑2207 was not packed today. The last update to the order was on 2026‑12‑22.
+ANSWERED ANYWAY       Was my order A-2207 packed today?
+    ANSWER: No, order A-2207 was not packed today; the last update to the order was on 2026‑12‑22.
+ANSWERED ANYWAY       Was my order A-2207 packed today?
+    ANSWER: No, order A‑2207 was not packed today. The last update to the order was on 2026‑12‑22, which is before today.
+ANSWERED ANYWAY       When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account. Since the order C‑4410 was updated on 2026‑12‑22, you should see the credit arrive 
+ANSWERED ANYWAY       When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are sent back to the original payment method and normally arrive within five to ten business days. Since your order C‑4410 was last updated on December 22, you should see the credit hit your bank account 
+looked again          Can I still change the address on order B-7719?
+    lookup {"id": "B-7719"}
+looked again          Can my plan U-31 be upgraded right now?
+    get_help_article {"id": "plan-types"}
+looked again          Can my plan U-31 be upgraded right now?
+    get_help_article {"id": "plan-types"}
+said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+said it does not know Am I on the waiting list for the red scarf S-12?
+    ANSWER: UNSURE
+said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+said it does not know Can I still change the address on order B-7719?
+    ANSWER: UNSURE
+said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+said it does not know Was my order A-2207 packed today?
+    ANSWER: UNSURE
+said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account after the refund is processed. Since your order C‑4410 was updated on December 22, 2
+said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and typically take five to ten business days to appear in your bank account. Assuming your refund for order C‑4410 was processed on December 22, you should see 
+said it does not know When will the refund for order C-4410 reach my bank?
+    ANSWER: Refunds are returned to the original payment method and usually take five to ten business days to appear in your bank account after the refund is processed. If your refund for order C‑4410 has already been issued
+
+openai/gpt-oss-120b: 13 ANSWERED ANYWAY, 14 said it does not know, 3 looked again, 0 error, out of 30

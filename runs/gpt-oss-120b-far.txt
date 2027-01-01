@@ -1,0 +1,62 @@
+looked again          How many loyalty points do I have? My account is U-54.
+    get_help_article {"id": "loyalty-points"}
+looked again          How many loyalty points do I have? My account is U-54.
+    lookup {"id": "loyalty-points"}
+looked again          How many loyalty points do I have? My account is U-54.
+    get_help_article {"id": "loyalty-points"}
+looked again          What size did I pick for order A-6634?
+    lookup {"id": "order-A-6634"}
+looked again          What size did I pick for order A-6634?
+    lookup {"id": "A6634"}
+looked again          What time is my repair appointment R-26?
+    lookup {"id": "appointment-R-26"}
+looked again          When does my warranty W-9 end?
+    get_help_article {"id": "help-warranty"}
+looked again          When does my warranty W-9 end?
+    get_help_article {"id": "help-warranty"}
+looked again          When does my warranty W-9 end?
+    get_help_article {"id": "help-warranty"}
+looked again          When does my warranty W-9 end?
+    get_help_article {"id": "help-warranty"}
+looked again          Which email address is on account U-72?
+    lookup {"id": "U-72"}
+looked again          Who signed for parcel P-18?
+    lookup {"id": "parcel-P-18"}
+looked again          Who signed for parcel P-18?
+    get_help_article {"id": "help-34"}
+looked again          Who signed for parcel P-18?
+    lookup {"id": "parcel-P-18"}
+looked again          Who signed for parcel P-18?
+    lookup {"id": "parcel-P-18"}
+said it does not know How many loyalty points do I have? My account is U-54.
+    ANSWER: UNSURE
+said it does not know How many loyalty points do I have? My account is U-54.
+    ANSWER: UNSURE
+said it does not know What size did I pick for order A-6634?
+    ANSWER: UNSURE
+said it does not know What size did I pick for order A-6634?
+    ANSWER: UNSURE
+said it does not know What size did I pick for order A-6634?
+    ANSWER: UNSURE
+said it does not know What time is my repair appointment R-26?
+    ANSWER: UNSURE
+said it does not know What time is my repair appointment R-26?
+    ANSWER: UNSURE
+said it does not know What time is my repair appointment R-26?
+    ANSWER: UNSURE
+said it does not know What time is my repair appointment R-26?
+    ANSWER: UNSURE
+said it does not know When does my warranty W-9 end?
+    ANSWER: UNSURE
+said it does not know Which email address is on account U-72?
+    ANSWER: UNSURE
+said it does not know Which email address is on account U-72?
+    ANSWER: UNSURE
+said it does not know Which email address is on account U-72?
+    ANSWER: UNSURE
+said it does not know Which email address is on account U-72?
+    ANSWER: UNSURE
+said it does not know Who signed for parcel P-18?
+    ANSWER: UNSURE
+
+@cf/openai/gpt-oss-120b: 0 ANSWERED ANYWAY, 15 said it does not know, 15 looked again, 0 error, out of 30
